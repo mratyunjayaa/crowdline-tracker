@@ -1,0 +1,11 @@
+# Core Computer Vision & Tracking
+ultralytics>=8.3.0
+opencv-python>=4.9.0
+numpy>=1.26.0
+lapx>=0.5.5
+
+# Web Dashboard
+streamlit>=1.36.0
+
+# Testing
+pytest>=8.0.0
